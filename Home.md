@@ -1,1 +1,1 @@
-Welcome to the WikiPy wiki!
+https://github.com/SpaceN64/WikiPy/wiki/Installation
