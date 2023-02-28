@@ -15,7 +15,7 @@ Then, copy the underneath path (for your OS), and open the file in either notepa
 
 `/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/site-packages/wikipedia.py`
 
-Go to _line 389_, and replace the line of code with lis = BeautifulSoup(html, "html.parser").find_all('li').
+Go to _line 389_, and replace the line of code with `lis = BeautifulSoup(html, "html.parser").find_all('li')`.
 
 ## Step 2:
 
